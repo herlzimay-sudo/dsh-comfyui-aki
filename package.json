@@ -1,0 +1,37 @@
+{
+  "name": "dsh-comfyui-aki",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "本地 ComfyUI-AKI 一键绘图：内置 7 套工作流与提示词规则，提供 comfy_draw / comfy_guide / comfy_status 工具，自动启动本地 ComfyUI。",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./integration": "./lib/integration.js"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "engines": {
+    "node": ">=22.13",
+    "dsh": ">=0.4.0-rc.2 <0.5.0"
+  },
+  "files": [
+    "lib",
+    "skills",
+    "locale",
+    "cordis.patch.yml",
+    "README.md",
+    "icon.svg"
+  ],
+  "scripts": {
+    "test": "node test/graphs.test.mjs"
+  },
+  "author": "herlzimay-sudo",
+  "license": "MIT"
+}
