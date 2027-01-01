@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "ComfyUI-AKI 一键绘图",
+    "description": "内置 7 套本地 ComfyUI 工作流与提示词规则；AI 用 comfy_draw 直接出图，自动启动 ComfyUI 并返回图片路径。"
+  }
+}
