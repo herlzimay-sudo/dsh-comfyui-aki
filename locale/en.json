@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "ComfyUI-AKI one-click drawing",
+    "description": "Seven built-in local ComfyUI workflows with prompt rules; comfy_draw starts ComfyUI, generates images and returns their paths."
+  }
+}
