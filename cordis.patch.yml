@@ -1,0 +1,12 @@
+- insert:
+    - id: comfyui-aki
+      name: dsh-comfyui-aki
+      config:
+        comfyUrl: 'http://127.0.0.1:8188'
+        comfyDir: 'D:\ComfyUI-AKI'
+        pythonExe: 'D:\ComfyUI-AKI\python\python.exe'
+        mainPy: 'D:\ComfyUI-AKI\ComfyUI\main.py'
+        launchIfStopped: true
+        startupTimeoutSeconds: 120
+        generationTimeoutSeconds: 240
+        outputDir: ''
