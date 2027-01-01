@@ -2,7 +2,7 @@
 
 给 DeepSeek Harness（DSH）用的本地 ComfyUI-AKI 一键绘图插件。把 `D:\ComfyUI-AKI` 里已经调好的 7 套工作流封装成 3 个模型工具，AI 不需要读 38KB 的交接书，也不用手动打开 ComfyUI 界面。
 
-![Manhwa 预设实机出图](./docs/preview.png)
+![Manhwa 预设实机出图](./docs/comfy-aki-preview.png)
 
 ## 工具
 
